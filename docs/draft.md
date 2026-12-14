@@ -102,6 +102,7 @@ Brendan Gibbs (Arista Vice President, Product Line Management • Customer Engin
 ![Image Placememt](img/Dec26_pic2.png)
 
 The initial phase of artificial intelligence (AI) buildouts concentrated compute nodes in massive, centralized clusters, but the need for greater scale has led operators to span training clusters across multiple data centers with AI scale-across solutions. Now, the operational reality of centralized inferencing has emerged as the new frontier requiring a distributed solution. Training can tolerate being tucked away near remote power grids, while inferencing cannot. As AI transitions from static prompts to real-time interaction, intelligence must be distributed across front-end networks spanning distinct geographies, regional hubs, and enterprise perimeters. The drivers behind this distributed inferencing shift are urgent and practical:
+
 - The Latency Tax on Geographically Dispersed Users: Delivering snappy interactions to a global user base requires placing inference nodes close to users. Shaving 40 to 60 milliseconds off round-trip WAN transport can be the difference between an interface that feels intuitive and one that feels unresponsive.
 - The Multiplicative Delay of Agentic AI: The rise of autonomous AI agents and complex, chained reasoning workflows compounds this latency penalty exponentially. When an agent must make eight sequential tool calls, search queries, and sub-model invocations to fulfill a single request, a 50ms network delay per turn turns a three-second task into a sluggish, disjointed crawl. Line-by-line chatbot streaming quickly degrades into an unacceptable user experience.
 - Data Sovereignty and Compliance: Local data privacy regulations (such as GDPR and national healthcare or financial mandates) forbid sensitive user prompts and proprietary customer data from crossing national borders to central processing hubs. Localized inferencing clusters solve national compliance.
@@ -139,8 +140,11 @@ The future belongs to networks built for machine speed, ironclad consistency, an
 **References**
 
 [Press Release](https://www.arista.com/en/company/news/press-release/25174-pr-20261117)
+
 [7020R4 Data Sheet](https://www.arista.com/assets/data/pdf/Datasheets/7020R4-Datasheet.pdf)
+
 [7280R4 Quick Look](https://www.arista.com/assets/data/pdf/Datasheets/7280R4-Quick-Look.pdf)
+
 [7280R4 Data Sheet](https://www.arista.com/assets/data/pdf/Datasheets/7280R4-Series-Datasheet.pdf)
 
 ---
@@ -195,7 +199,7 @@ Click on the boxes below to be directed to Arista's website for additional lists
 
 ---
 
-## __* Security Advisories and Field Notices*__
+## __*Security Advisories and Field Notices*__
 
 ![Image Placement](img/Security_image_2.png)
 
@@ -233,7 +237,7 @@ Click on the boxes below to be directed to Arista's website for additional lists
 
 
 
-## __* Product Updates*__
+## __*Product Updates*__
 
 ![Image Placement](img/Product_image.png)
 
