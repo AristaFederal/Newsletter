@@ -272,7 +272,7 @@ Arista has revamped their certifications! The new **Arista Certified Engineer (A
 
 
 ---
-## *Your Southwest Regional Team is Here to Support Your Success.* 
+## *Your Federal Team is Here to Support Your Success.* 
 
 ![Image Placement](img/Arista_Banner.png)
 
