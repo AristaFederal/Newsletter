@@ -12,29 +12,31 @@
 [1]: img/arista-federal-logo.png
 [2]: http://www.aristafederal.com
 
-# Welcome to the November 2026 edition of the Arista Federal Newsletter, created for our valued Federal Agency and System Integrator customers.
+# Welcome to the December 2026 edition of the Arista Federal Newsletter, created for our valued Federal Agency and System Integrator customers.
 
-**Veterans Day – Honoring Those Who Served**
+**From Innovation to Mission Impact – Looking Ahead to 2027**
 
-Each November 11, our nation pauses to honor the courage, dedication, and sacrifice of the men and women who have served in the United States Armed Forces.
+As 2026 draws to a close, we reflect on a year of extraordinary technological innovation. Artificial Intelligence, automation, and cybersecurity continue to reshape the IT landscape, challenging organizations to rethink how they design, deploy, secure, and operate their technology infrastructure.
 
-Veterans Day traces its origins to **Armistice Day**, commemorating the end of World War I hostilities on November 11, 1918, at the 11th hour of the 11th day of the 11th month. President Woodrow Wilson first proclaimed Armistice Day in 1919, and it became a federal holiday in 1938. Following World War II and the Korean War, Congress officially renamed the holiday **Veterans Day in 1954**, expanding its purpose to honor American veterans of all wars and periods of service.
+Yet, innovation alone does not define success. Its true value lies in the outcomes it enables.
 
-While both Veterans Day and Memorial Day recognize military service and sacrifice, they serve distinct purposes. **Memorial Day**, observed on the last Monday in May, specifically honors those who died while serving our country. **V**eterans Day**, observed on November 11, honors all who have served in the U.S. Armed Forces, both living and deceased, with particular emphasis on thanking living veterans for their service.
+For our Federal customers, that means enhanced mission capabilities, greater operational efficiencies, stronger cybersecurity, reduced complexity, and better stewardship of taxpayer dollars.
 
-This Veterans Day, the Arista Federal Team proudly extends our deepest gratitude to our nation's veterans, including those among our colleagues, customers, and partners. Your service, commitment, and sacrifice have helped safeguard the freedoms we enjoy today.
+As we look toward 2027, the opportunity is not simply to do more with technology, but to accomplish more through technology. Arista's Modern Enterprise approach embraces this philosophy. delivering greater capability, less complexity, and lower operational costs through a consistent, open, software-driven architecture.
 
-**To all who have worn the uniform, thank you for your service.**
+**Technology will continue to evolve. The mission remains.**
+
+On behalf of the entire Arista Federal Team, thank you for your continued partnership and trust throughout 2026. We wish you, your colleagues, and your families a wonderful holiday season and a happy, healthy, and successful New Year.
 
 In this month’s newsletter, you’ll find:
 
-- **Arista 7280R4 Series: Powering the Next Generation of AI Networking**
+- **Why Federal IT modernization must be driven by mission outcomes rather than technology alone.**
 
-    AI performance is only as strong as the network behind it. In this article, **Arista Federal Client Director Kevin Carey** explores how the **Arista 7280R4 Series** helps Federal agencies, defense organizations, and Federal System Integrators maximize their AI investments. Combining high-performance 800G connectivity, intelligent traffic management, and the operational simplicity of EOS and CloudVision, the 7280R4 delivers more than just speed, it helps organizations improve AI infrastructure efficiency, strengthen cyber resilience, and build scalable, mission-ready networks. **In the AI era, the network isn't just connecting computing resources, it's enabling their full potential.**
+    In this article, Arista Federal Client Director Kevin Carey explores how advancements in AI networking, architectural consistency, cybersecurity, and operational simplicity are reshaping the future of Federal IT. At Arista, we believe modernization should deliver greater capabilities, not greater complexity, empowering Federal Agencies and System Integrators to accelerate innovation, strengthen mission readiness, and maximize operational value.
 
-- **Next-Gen Scale-Up Networking for AI Fabrics**
+- **Real-Time AI Inferencing Demands a Distributed Front-End Network**
 
-    As AI transforms Federal missions, defense systems, and critical infrastructure, the demand for scalable, high-performance networking continues to accelerate. In this Arista Blog article, **Arista's Arihant Jain and Vijay Vusirikala** discuss how next-generation scale-up networking is reshaping AI infrastructure through open, Ethernet-based architectures that deliver greater performance, flexibility, and resilience while avoiding proprietary vendor lock-in. **Their insights highlight how Arista is helping lead the evolution of AI networking to support increasingly demanding workloads and future mission requirements.**
+    As AI evolves from centralized training to real-time inferencing and agentic AI, federal agencies and system integrators must rethink their network architectures to support distributed, mission-critical intelligence. Low latency, security, resiliency, data sovereignty, and operational simplicity are increasingly essential. In this Arista Blog article, Arista's Tyson Lamoreaux and Brendan Gibbs explore how Arista’s single EOS architecture and expanded R4 routing portfolio address these challenges, enabling secure, high-performance distributed AI networks without introducing unnecessary operational complexity. Their insights highlight how Arista is helping shape the future of AI networking, empowering the Federal community to support increasingly demanding AI workloads and evolving mission requirements from the data center to the mission edge.
 
 We welcome your feedback, ideas, and requests for this newsletter at <fed@aristafederal.com.>
 
@@ -49,148 +51,101 @@ As always, thank you for your partnership and trust in Arista. We remain committ
 [4]: https://blogs.arista.com/blog
 
 ---
-##Arista 7280R4 Series: Powering the Next Generation of AI Networking##
+##Why Federal IT modernization must be driven by mission outcomes rather than technology alone.##
 
-By Kevin Carey – Arista Federal Client Director
+By: Kevin Carey Arista Federal Client Director
 
-**Delivering the Performance, Resilience, and Security Required for AI-Driven Federal Missions**
+Throughout history, the most transformative technological advancements have been measured not by the sophistication of the technology itself, but by what they enabled people and organizations to accomplish.
 
-Artificial Intelligence is transforming how Federal agencies, defense organizations, and Federal System Integrators operate. As organizations invest heavily in xPUs, accelerators, and advanced computing platforms, an equally important consideration is often overlooked: **AI performance depends not only on computing power, but also on how efficiently data moves across the network.**
+As we close out 2026, artificial intelligence, automation, cybersecurity, and cloud networking are transforming the Federal IT landscape at an unprecedented pace. Yet, the fundamental objectives of our Federal Agencies and System Integrators remain unchanged: strengthening national security, improving mission effectiveness, delivering better services, and maximizing the value of every dollar.
 
-AI workloads generate enormous volumes of traffic between computing resources, creating significant demands on network bandwidth, congestion management, and reliability. When the network becomes a bottleneck, expensive computing resources spend valuable time waiting for data rather than processing it, reducing efficiency and the return on AI investments.
+**Innovation Without Unnecessary Complexity**
 
-**For Federal customers, the challenge is straightforward: How do you ensure your network keeps pace with AI investments without introducing unnecessary complexity, cost, or operational risk?**
+The challenge facing Federal IT leaders is not simply adopting new technologies, but integrating them without introducing additional layers of complexity, operational overhead, and security risk.
 
-Arista's 7280R4 Series is designed to address that challenge.
+Every disparate operating system, fragmented management platform, and manual operational process consumes valuable resources that could otherwise be directed toward mission innovation.
 
-![Image Placememt](img/Nov26_pic1.png)
+What if modernization could deliver greater capabilities while simplifying the IT environment?
 
-**Arista 7280R4: More Than Just a Faster Switch**
+This is the philosophy behind Arista's Modern Enterprise approach. Through a unified operating system (EOS), open standards, intelligent automation, and real-time network visibility, Arista is helping organizations rethink the traditional relationship between technological advancement and operational complexity.
+ 
+![Image Placememt](img/Dec26_pic1.png)
 
-The Arista 7280R4 Series combines high-density 800GbE connectivity, up to 25.6 Tbps (51.2 Tbps Full Duplex) of line-rate, non-blocking throughput, with up to 32 ports of 800GbE of switching capacity, and intelligent deep-buffer architecture to deliver the performance and scalability required for demanding AI, cloud, and high-performance computing environments.
+**Turning Innovation into Mission Outcomes**
 
-However, the real value extends beyond technical specifications. The 7280R4 helps organizations maximize AI infrastructure investments, simplify operations, strengthen security, and prepare for future growth.
+As we look toward 2027, the opportunity for the Federal community extends well beyond infrastructure modernization. It is about establishing a technology foundation that enables:
 
-Three capabilities make the platform particularly compelling for Federal customers.
+- **Mission Agility** – Responding more rapidly to evolving mission requirements.
+- **AI Readiness** – Delivering secure, high-performance intelligence from the data center to the mission edge.
+- **Cyber Resiliency** – Strengthening security through architectural consistency, visibility, and automation.
+- **Operational Excellence** – Reducing complexity, accelerating deployment, and lowering operational costs.
+- **Strategic Resource Optimization** – Redirecting valuable resources from maintaining infrastructure to advancing the mission.
 
-1. Maximizing AI Infrastructure Performance
+**A New Year. A Renewed Focus on the Mission.**
 
-    AI workloads generate significant bursts of network traffic as xPUs and other computing resources exchange data. Without effective traffic management, congestion can slow processing and reduce overall computing efficiency.
+As we enter 2027, perhaps the most important question is not how much new technology an organization can adopt, but how effectively that technology can advance its mission.
 
-    The 7280R4 combines high-bandwidth connectivity with intelligent deep buffering and advanced congestion management to help minimize packet loss and maintain more predictable performance.
+At Arista, we believe the future of Federal IT should be defined by greater capabilities, greater simplicity, greater resiliency, and greater operational value.
 
-    **The business value is simple: Keep expensive AI computing resources processing information rather than waiting for the network.**
+Because the ultimate measure of innovation is not the technology we deploy, it is the mission outcomes we enable.
 
-2. Protecting Investments While Preparing for the Future
-
-    AI technology is evolving rapidly, and Federal organizations need infrastructure that can grow without constant redesigns or disruptive technology transitions.
-
-    With flexible connectivity ranging from 25GbE to 800GbE and support for high-density 400G/800G DWDM, the Arista 7280R4 enables organizations to expand, modernize, and simplify existing network infrastructure while reducing operational complexity and costs. This flexibility helps protect existing investments while providing a scalable, future-ready foundation for next-generation AI infrastructure.
-
-    Arista's open, Ethernet-based approach also provides flexibility across computing platforms and technology vendors, helping organizations avoid unnecessary proprietary dependencies.
-
-    **The objective is not simply to build a faster network today, but to establish an architecture capable of supporting tomorrow's AI requirements.**
-
-3. Simplifying Operations While Strengthening Security
-
-    Performance alone is not enough. Federal organizations must also manage operational costs, cybersecurity requirements, and infrastructure complexity.
-
-    The 7280R4 runs Arista EOS, providing the same consistent, highly resilient network operating system used across Arista's broader portfolio. Combined with Arista CloudVision, organizations gain centralized visibility, automation, analytics, and simplified network management.
-
-    The platform also supports hardware-based encryption technologies, including MACsec, IPsec, and VXLANsec, helping protect sensitive data moving across the infrastructure.
-
-    For Federal customers, this combination of performance, security, and operational consistency can help reduce administrative overhead, strengthen cyber resilience, and support Zero Trust initiatives.
-
-**Why This Matters for Federal Customers**
-
-Federal AI initiatives are ultimately about improving mission outcomes, whether accelerating intelligence analysis, supporting digital engineering, strengthening cybersecurity, or enabling advanced simulations.
-
-At the same time, agencies and defense contractors face constrained budgets, limited IT resources, increasing cybersecurity demands, and pressure to modernize aging infrastructure.
-
-The 7280R4 helps address these challenges by delivering greater AI infrastructure efficiency, improved scalability, simplified operations, integrated security, and long-term investment flexibility.
-
-For Federal System Integrators, these same capabilities support the delivery of scalable AI solutions that are easier to integrate, manage, and sustain throughout their lifecycle.
-
-**The Arista Advantage: Building AI Infrastructure That Delivers Mission Value**
-
-One of Arista's greatest strengths has always been its ability to combine high-performance networking with software quality, architectural consistency, and operational simplicity.
-
-The 7280R4 builds on that foundation, bringing together high-density 800G networking, intelligent traffic management, EOS, and CloudVision in a scalable Ethernet-based architecture.
-
-As AI continues to evolve, the network is becoming a critical component of the computing environment itself. Organizations must look beyond xPUs and processing power to ensure their infrastructure can support these investments efficiently, securely, and at scale.
-
-**For Arista Federal customers, the opportunity is not simply to deploy faster switches. It is to build a more efficient, resilient, and future-ready AI infrastructure that maximizes technology investments while supporting critical mission objectives.**
-
-Ultimately, AI success will depend not just on how much computing power an organization deploys, but on how effectively those resources work together.
-
-**Arista is helping to make that possible.**
-
-**Arista Technical References**
-
-- [Arista 7280R4 Series Product Overview](https://www.arista.com/en/products/7280r4-series)
-
-- [Arista 7280R4 Technical Datasheet](https://www.arista.com/assets/data/pdf/Datasheets/7280R4-Series-Datasheet.pdf)
-
-- [Arista Extends Data Center and AI Leadership](https://blogs.arista.com/blog/arista-extends-dc-ai-leadership-with-new-platforms-higher-speed)
+**Technology will continue to evolve. The mission remains.**
 
 ---
-##Next-Gen Scale-Up Networking for AI Fabrics##
+Real-Time AI Inferencing Demands a Distributed Front-End Network
 
-By: Arihant Jain (Arista Senior Product Manager • Customer Engineering)
+By: 
 
-Vijay Vusirikala (Arista Distinguished Leader - AI Systems • Customer Engineering)
+Tyson Lamoreaux (Arista Senior Vice President, Cloud and AI Networking • Customer Engineering 
+Brendan Gibbs (Arista Vice President, Product Line Management • Customer Engineering)
 
-![Image Placememt](img/Nov26_pic2.png)
+![Image Placememt](img/Dec26_pic2.png)
 
-AI infrastructure is exploding beyond single-server boundaries. As models grow and workloads demand tightly synchronized communication across larger accelerator pools, local PCIe, CXL, and proprietary interconnects are no longer sufficient as the primary scale-up mechanism. They remain important within the server, but can create constrained compute islands across accelerator generations, system designs, and vendors. Operators are moving toward rack-scale scale-up domains, interconnecting tens to hundreds of XPUs across enclosures with high-bandwidth, low-latency links to operate as a single, tightly coupled supercomputing instance.
+The initial phase of artificial intelligence (AI) buildouts concentrated compute nodes in massive, centralized clusters, but the need for greater scale has led operators to span training clusters across multiple data centers with AI scale-across solutions. Now, the operational reality of centralized inferencing has emerged as the new frontier requiring a distributed solution. Training can tolerate being tucked away near remote power grids, while inferencing cannot. As AI transitions from static prompts to real-time interaction, intelligence must be distributed across front-end networks spanning distinct geographies, regional hubs, and enterprise perimeters. The drivers behind this distributed inferencing shift are urgent and practical:
 
-Expanding scale-up domains to hundreds of XPUs fundamentally shifts connectivity demands and creates a new compute+network-centric paradigm. The network is no longer simply the fabric between servers; it becomes part of the compute system itself. Just as Ethernet has become the leading open foundation for AI scale-out fabrics, the industry is now advancing Ethernet-based scale-up solutions for performance, openness, interoperability, and ecosystem choice.
+- The Latency Tax on Geographically Dispersed Users: Delivering snappy interactions to a global user base requires placing inference nodes close to users. Shaving 40 to 60 milliseconds off round-trip WAN transport can be the difference between an interface that feels intuitive and one that feels unresponsive.
+- The Multiplicative Delay of Agentic AI: The rise of autonomous AI agents and complex, chained reasoning workflows compounds this latency penalty exponentially. When an agent must make eight sequential tool calls, search queries, and sub-model invocations to fulfill a single request, a 50ms network delay per turn turns a three-second task into a sluggish, disjointed crawl. Line-by-line chatbot streaming quickly degrades into an unacceptable user experience.
+- Data Sovereignty and Compliance: Local data privacy regulations (such as GDPR and national healthcare or financial mandates) forbid sensitive user prompts and proprietary customer data from crossing national borders to central processing hubs. Localized inferencing clusters solve national compliance.
+- Grid and Power Constraints: The sheer electrical draw of gigawatt-scale data centers has hit severe utility limits. Distributing inference nodes across metro edges, colocation centers, and regional hubs unlocks available power capacity while relieving congestion on core backbones.
 
-**Evolution from Server I/O → Rack-Scale**
-
-Recognizing the critical need for an open scale-up ecosystem, Arista galvanized the Ethernet for Scale-Up Networks (ESUN) initiative within OCP as a founding member alongside industry leaders such as Broadcom, Meta, and Microsoft. ESUN is focused on open Ethernet switching and framing for tightly coupled AI fabrics, including lossless delivery, error resiliency, and scale. A rack-scale scale-up fabric must deliver:
-
-- High Radix & Single-Hop Topologies: Support scale-up domains spanning beyond 72 or 144 XPUs to hundreds and ultimately thousands of accelerators while minimizing hop count.
-- Lossless Transport for Low Latency: Incorporating congestion control ensures deterministic, in-order packet delivery for tensor-parallel collective operations without tail-latency spikes.
-- Reliable 200G/Lane Systems: Engineered specifically for 224G (and beyond) signaling, optimizing Signal Integrity (SI) and Power Integrity (PI) while deploying advanced liquid cooling for high-density.
-- Advanced Diagnostic and Telemetry: A robust hardware diagnostic and telemetry layer to guarantee bit-error correction, secure boot, and physical validation whether running Arista EOS® or an open NOS like SONiC.
-- Robust and Resilient NOS: Massive bandwidth demands and XPU uptime require modern, robust, secure, battle-tested software running atop the network.
-
-**Three Rack-Scale Options**
-
-To accommodate diverse datacenter footprints, thermal profiles, and accelerator architectures, Arista has pioneered three specialized liquid-cooled physical scale-up rack solutions in partnership with AMD, Arm, Broadcom, d-Matrix, Meta, Microsoft, and Qualcomm. Inspired by OCP’s open infrastructure direction, these designs provide a flexible path to integrate compute, networking, power, and liquid cooling across evolving high-density AI deployments.
-
-1. Orthogonal Chassis Design: Using direct orthogonal connectivity between accelerator and switch blades, supporting accelerator density of 144 XPUs in 100 kW to 400 kW direct liquid cooling envelopes.
-
-2. Cabled Backplane Design: Combines a high-density cabled backplane with a modular rack structure to enable a highly serviceable design.
-
-3. Cross-Rack Design: A modular architecture providing maximum flexibility to scale compute and networking across multi-rack deployments, enabling larger scaling domains across scale-up and scale-out.
+Distributing inference across the map solves proximity to end users, but it introduces massive network complexity. Front-end inferencing networks do not operate in a vacuum, but must seamlessly stitch together heterogeneous environments, linking XPU accelerator clusters to storage systems, WAN backbones, and legacy data center applications, all while handling concurrent AI and non-AI traffic over vast distances.
  
-![Image Placememt](img/Nov26_pic3.png)
+![Image Placememt](img/Dec26_pic3.png) 
+Figure 1: The Emerging Need for Distributed Inferencing
 
-**Arista Etherlink for Scale-Up: Supporting 144 Accelerators and Beyond**
+Legacy networking vendors respond to this heterogeneity with their customary playbook: fragmented silos of separate operating systems and incompatible silicon architectures cobbled together over decades. Their engineers are split across parallel codebases, forcing painful feature-parity efforts that hinder quality and security initiatives, and multiplying operational friction for end customers.
 
-Arista's rack-scale Etherlink network architecture, designated as **Etherlink SU-144**, supports unified scale-up domains of up to 144 accelerators. With a cross-rack scale-up architecture, the number of XPUs grows to 1024 using multi-rack interconnects. Arista’s open architecture stands in contrast to proprietary scale-up configurations based on a locked-in accelerator and interconnect ecosystem. ESUN provides network operators flexibility across accelerators, switching silicon, optics, physical rack designs, and network software while retaining the high bandwidth, low latency, and reliable in-order delivery required for collective communication.
+Arista approaches the problem from the opposite philosophy: one operating system, everywhere. Arista’s EOSⓇ (Extensible Operating System), powered by our custom-built, cloud-grade routing stack, delivers architectural consistency across AI clusters, cloud backbones, data centers, and distributed routing edges. This consistency strips away the artificial friction imposed by fragmentation from legacy vendors, giving operators the agility to scale distributed AI without ballooning operational overhead.
 
-**The Powerful Role of Diagnostics**
+**Agility in a Post-Mythos Security Reality**
 
-At rack scale, raw bandwidth only matters if the physical system can be validated, monitored, and serviced predictably. Arista Netdi (Network Diagnostics Infrastructure) provides a common diagnostics and telemetry foundation at both the switch and rack level. Built on more than 8,000 person-years of development, it provides deep hardware-level validation, signal integrity analysis, secure boot attestation, and Single Event Upset (SEU) resiliency, supporting rich telemetry for the switch, physical optics, power shelves, and liquid cooling infrastructure. Netdi is entirely NOS-agnostic, giving customers full operational insight no matter which NOS they run. While Arista champions the freedom of NOS choice, Arista’s EOS remains the industry's leading resilient, secure NOS across all AI fabric roles, including scale-up networks, especially in an era of AI-enabled adversaries looking to exploit software vulnerabilities. 
+This architectural divergence is even more critical considering modern security realities. In a post-Mythos world, where frontier AI discovery engines and automated exploit chaining discover software vulnerabilities at machine speed, the historical buffer between vulnerability disclosure and weaponized exploits has collapsed.
 
-Arista provides an open path for cloud and enterprise operators to scale heterogeneous AI supercomputing infrastructures without vendor lock-in. It achieves this by combining standards-based ESUN transport, flexible physical topologies spanning orthogonal, cabled backplane, and cross-rack architectures, Etherlink SU-144 scale-up domains, and Arista Netdi™ hardware diagnostics. Welcome to the new era of rack scale-up networking!
+Legacy vendors with multiple parallel operating systems are caught flat-footed. Every AI-assisted attack vector triggers a chaotic scramble to triage, patch, and qualify each operating system across different AI, DC, WAN, and switching portfolios. Customer qualification cycles drag on for months, leaving critical perimeter devices exposed.
+
+With Arista, one routing stack spans your entire footprint. Vulnerability mitigation is centralized, consistent, and validated at scale. Because EOS is built on a single, clean state-streaming software architecture, security updates are streamlined, predictable, and rapidly deployable. Customers can maintain machine-speed defense without having to requalify software variants across their AI fabrics. Moreover, these updates can often be applied without the need for a reboot, thus eliminating any network downtime. That secure software foundation then becomes the springboard for distributed, large-scale inference.
+
+**Built for Distributed Inferencing: Expanded Arista R4 Routing Portfolio**
+
+To anchor these distributed front-end networks, Arista has introduced purpose-built R4 series platforms to ensure secure, reliable, and low-latency inferencing transport.
+
+- Integrated, Wire-Speed Encryption: Securing distributed inferencing over public networks and shared fiber requires encryption that does not penalize application latency, ensuring that proprietary prompt data, customer credentials, and model weights remain secure in transit. The R4 platforms integrate line-rate encryption into every port via Tuneless, including MACsec, IPsec, and Vlasic.
+- High Availability Spines with Redundant Control Planes: At data center interconnect (DCI) and WAN edge perimeters, downtime is not an option. New R4 platforms introduce dual Supervisor Engines to provide fully redundant control planes. This hardware resilience allows downstream edge compute and inferencing clusters to remain robustly connected without single points of failure.
+- Deep-Buffered Access Leaves for Heterogeneous Inferencing: Distributed inferencing is subject to sudden, heavy traffic spikes due to unpredictable user demand, and must accommodate mismatches in port speeds and latency tolerances across compute, storage, and WAN domains. New R4 platforms feature deep packet buffering paired with virtual output queues (VOQs) to ensure consistent inferencing response times over long distances.
+
+Distributed inferencing is the architectural frontier of modern, responsive enterprise and neocloud networks. Legacy vendors will continue to offer decades-old playbooks, juggling disjointed operating systems and patchwork feature sets.
+
+The future belongs to networks built for machine speed, ironclad consistency, and uncompromised software quality and security. With Arista EOS and the new R4 routing portfolio, the infrastructure to power distributed intelligence with real-time inferencing has arrived.
 
 **References**
 
-[AI Innovators video](youtube.com/watch?si=7LhY0Y_3RZX8gBr_&v=FzwydqLKHxI&feature=youtu.be)
+[Press Release](https://www.arista.com/en/company/news/press-release/25174-pr-20261117)
 
-[The Many Facets of AI Fabrics](https://blogs.arista.com/blog/the-many-facets-of-ai-fabrics)
+[7020R4 Data Sheet](https://www.arista.com/assets/data/pdf/Datasheets/7020R4-Datasheet.pdf)
 
-[AI white paper](https://www.arista.com/assets/data/pdf/Whitepapers/AI-Network-WP.pdf)
+[7280R4 Quick Look](https://www.arista.com/assets/data/pdf/Datasheets/7280R4-Quick-Look.pdf)
 
-[Netdi white paper](https://www.arista.com/assets/data/pdf/Arista-Netdi-Whitepaper.pdf)
-
-[Infrastructure Security Webinar](https://www.arista.com/en/24739-keys-to-the-kingdom-webinar)
-
-[Press Release](https://www.arista.com/en/company/news/press-release/24818-pr-20261007)
+[7280R4 Data Sheet](https://www.arista.com/assets/data/pdf/Datasheets/7280R4-Series-Datasheet.pdf)
 
 ---
 ## __*Upcoming Events*__  
@@ -267,18 +222,20 @@ Click on the boxes below to be directed to Arista's website for additional lists
 <br>
 
 ### **Field Notices**
-- **issue triggering a reboot of the switch after 1042 days of uptime** — [Field Notice 0142](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 15th, 2026)*
-- **CVA Appliance Host Resource Reservation** — [Field Notice 0141](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 12th, 2026)*
-- **CVP On-Prem Data Retention** — [Field Notice 0140](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 9th, 2026)*
-- **Migration of Wi-Fi services from arista.com to arista.io** — [Field Notice 0139](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 8th, 2026)*
-- **Change in defaults of configuration options in CV-CUE after 15th January, 2027** (SSID profiles and Access Point Groups) — [Field Notice 0138](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 8th, 2026)*
-- **New EOS image signing key** (This applies to platforms running EOS 4.30.1F or earlier versions that have Secure Boot enabled) — [Field Notice 0137](https://www.arista.com/en/support/advisories-notices){: target="_blank" } <br> *(October 7th, 2026)*
-
+- **CloudVision On-Prem Kubernetes API Server** — [Field Notice 0148](https://www.arista.com/en/support/advisories-notices/field-notice/25223-field-notice-0148){: target="_blank" } <br> *(November 23rd, 2026)*
+- **eMudhra Intermediate CA key compromise** — [Field Notice 0147](https://www.arista.com/en/support/advisories-notices/field-notice/25222-field-notice-0147){: target="_blank" } <br> *(November 23rd, 2026)*
+- **VeloCloud Edge devices Man in the Middle attacks exposure** — [Field Notice 0146](https://www.arista.com/en/support/advisories-notices/field-notice/25175-field-notice-0146){: target="_blank" } <br> *(November 17th, 2026)*
+- **Arista Infrastructure services transitioning to Dual Stack IPv4 IPv6 for AP to Cloud Connectivity** — [Field Notice 0145](https://www.arista.com/en/support/advisories-notices/field-notice/25059-field-notice-0145){: target="_blank" } <br> *(November 10th, 2026)*
+- **Canada Permanent Daylight Savings Time** — [Field Notice 0144](https://www.arista.com/en/support/advisories-notices/field-notice/25022-field-notice-0144){: target="_blank" } <br> *(November 3rd, 2026)*
 <br>
 
 [View All of the Latest Advisories & Notices](https://www.arista.com/en/support/advisories-notices){: .md-button .md-button--primary target="_blank" }
 
+
 ---
+
+
+
 
 ## __*Product Updates*__
 
@@ -300,6 +257,7 @@ Click on the boxes below to be directed to Arista's website for additional lists
 
 [View All Latest End of Sale & Support Notices](https://www.arista.com/en/support/advisories-notices/endofsale){: .md-button .md-button--primary target="_blank" }
 
+
 ---
 
 ## Did You Know? 
@@ -310,14 +268,18 @@ Arista has revamped their certifications! The new **Arista Certified Engineer (A
 [Start your ACE journey now](https://www.training.arista.com/){ .md-button .md-button--primary target="_blank" }
 
 ---
-## *Your Federal Team is Here to Support Your Success.* 
+
+
+
+---
+## *Your Southwest Regional Team is Here to Support Your Success.* 
 
 ![Image Placement](img/Arista_Banner.png)
 
+
 ---
-# *Feel Free to Reach Out To Us For Your Network Needs* 
-<figure markdown>
-![Image Placement](img/pictureOfNetworks.jpeg){: style="height:300px;width:800px"}  
-    <figcaption></figcaption>
-</figure>
-We thank you for taking the time to read out newsletter today. Feel free to reach out to your SE or ASE for more information or questions regardsing your network operations. Until next month, have a good one! 
+<div style="background-color: #f8f9fa; border-left: 5px solid #004a99; padding: 20px; margin-top: 30px;">
+  <h3 style="color: #004a99; margin-top: 0;">Let's Connect</h3>
+  <p>Thanks for reading! Your local Arista team is here to help you navigate your evolving network needs. Reach out anytime to fed@arista.com for more information or technical guidance. Until next month—stay connected!</p>
+  <a href="mailto:fed@arista.com" class="md-button md-button--primary">Contact Your Local Team</a>
+</div>
