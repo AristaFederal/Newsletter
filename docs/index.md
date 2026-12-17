@@ -280,6 +280,6 @@ Arista has revamped their certifications! The new **Arista Certified Engineer (A
 ---
 <div style="background-color: #f8f9fa; border-left: 5px solid #004a99; padding: 20px; margin-top: 30px;">
   <h3 style="color: #004a99; margin-top: 0;">Let's Connect</h3>
-  <p>Thanks for reading! Your local Arista team is here to help you navigate your evolving network needs. Reach out anytime to fed@arista.com for more information or technical guidance. Until next month—stay connected!</p>
+  <p>Thanks for reading! Your local Arista team is here to help you navigate your evolving network needs. Reach out anytime to fed@aristafederal.com for more information or technical guidance. Until next month—stay connected!</p>
   <a href="mailto:fed@aristafederal.com" class="md-button md-button--primary">Contact Your Local Team</a>
 </div>
